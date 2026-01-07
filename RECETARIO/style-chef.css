@@ -1,0 +1,149 @@
+/* --- style-chef.css (Versión Premium Pink) --- */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap');
+
+:root {
+    --primary-color: #B05E78; /* Rosa Palo Elegante (Old Rose) */
+    --accent-color: #D4AF37;  /* Dorado suave para detalles */
+    --bg-color: #FFF9FA;      /* Fondo rosado muy pálido, casi blanco */
+    --text-dark: #4A4A4A;     /* Gris oscuro suave (más fácil de leer que el negro) */
+    --card-bg: #FFFFFF;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-dark);
+    margin: 0;
+    padding: 0;
+    line-height: 1.8; /* Más espacio entre líneas para leer mejor */
+    background-image: linear-gradient(to bottom, #fff0f5 0%, #fff9fa 100%);
+}
+
+/* HEADER ELEGANTE */
+header {
+    background: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+    box-shadow: 0 4px 20px rgba(176, 94, 120, 0.05); /* Sombra rosada muy sutil */
+}
+
+.logo {
+    font-family: 'Great Vibes', cursive; /* Fuente cursiva preciosa */
+    font-size: 3.5rem;
+    color: var(--primary-color);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 5px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.05);
+}
+
+.logo i {
+    font-size: 2rem;
+    color: var(--accent-color); /* Icono dorado */
+}
+
+/* CONTENEDOR */
+.container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.intro-text h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.intro-text p {
+    font-size: 1.2rem;
+    color: #777;
+    font-weight: 300;
+}
+
+/* TARJETAS DE RECETA (GRID) */
+.recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+.recipe-card {
+    background: var(--card-bg);
+    border-radius: 20px; /* Bordes muy redonditos */
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(176, 94, 120, 0.1); /* Sombra suave y elegante */
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.4s ease;
+    border: 1px solid #fff0f5;
+}
+
+.recipe-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(176, 94, 120, 0.2);
+}
+
+.card-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-bottom: 3px solid var(--accent-color); /* Línea dorada decorativa */
+}
+
+.card-body {
+    padding: 30px;
+    text-align: center;
+}
+
+.card-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    color: var(--primary-color);
+    margin: 0 0 15px 0;
+    font-weight: 700;
+}
+
+.btn-cook {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 25px;
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: 50px; /* Botón en forma de pastilla */
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: background 0.3s;
+}
+
+.btn-cook:hover {
+    background-color: #964a63; /* Un rosa más oscuro al pasar el mouse */
+}
+
+/* DETALLES DE RECETA INTERNA */
+.recipe-hero {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 40px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    border: 4px solid white;
+}
+
+.ingredients-box {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid #fce4ec; /* Borde rosa muy clarito */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+}
+
+.step-num {
+    background: var(--primary-color); /* Bolitas rosas */
+    color: white;
+    font-family: 'Playfair Display', serif;
+}
